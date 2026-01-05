@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "356562368403",
+    "project_id": "xclone-cac9e",
+    "storage_bucket": "xclone-cac9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356562368403:android:6954111b308f992a595a66",
+        "android_client_info": {
+          "package_name": "com.example.x_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTWN2hJWEYeCmFI4OOMxkT0Iew5e0qZ7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
